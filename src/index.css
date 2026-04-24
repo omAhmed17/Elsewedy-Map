@@ -1,0 +1,129 @@
+/* منع أي Scroll + ملء الشاشة */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+/* Layout page */
+.page {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Navbar */
+.navbar {
+  height: 60px;
+  background: #020617;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.brand {
+  font-weight: 800;
+}
+
+.nav-link {
+  color: #a5b4fc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Content area تحت navbar */
+.content {
+  height: calc(100vh - 60px);
+  width: 100%;
+  overflow: hidden;
+}
+
+/* HOME */
+.home {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.home h1 {
+  font-size: 3rem;
+  margin: 0 0 12px 0;
+}
+
+.home p {
+  color: #94a3b8;
+  max-width: 520px;
+  margin: 0;
+}
+
+.btn-primary {
+  margin-top: 24px;
+  padding: 12px 24px;
+  background: #6366f1;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.btn-primary:hover {
+  background: #4f46e5;
+}
+
+/* MAP */
+.map-container {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Info card */
+.info-card {
+  position: fixed;
+  top: 80px; /* تحت navbar */
+  right: 20px;
+  z-index: 9999;
+
+  background: #020617;
+  color: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  min-width: 240px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.info-card h3 {
+  margin: 0 0 10px 0;
+  color: #ffffff;
+}
+
+.info-card p {
+  margin: 6px 0;
+  color: #e5e7eb;
+}
+
+.info-card b {
+  color: #a5b4fc;
+}
+
+.hint {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #94a3b8;
+}
